@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BabyNest - Perlengkapan Bayi Lengkap</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--pink:#FFDDE8;
+--blue:#DFF4FF;
+--cream:#FFF8ED;
+--mint:#DDF8E8;
+--purple:#EFE4FF;
+--text:#4A4A4A;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#fff;
+color:var(--text);
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+background:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 15px rgba(0,0,0,.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-family:'Fredoka',sans-serif;
+font-size:32px;
+color:#FF8FAF;
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#555;
+font-weight:500;
+}
+
+.btn{
+background:#FF8FAF;
+color:white;
+padding:12px 25px;
+border-radius:50px;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#FFDDE8,#DFF4FF);
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:50px 8%;
+}
+
+.hero-content{
+flex:1;
+}
+
+.hero-content h1{
+font-family:'Fredoka',sans-serif;
+font-size:4rem;
+color:#FF6F91;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+width:90%;
+max-width:500px;
+border-radius:30px;
+}
+
+/* SECTION */
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-family:'Fredoka',sans-serif;
+font-size:2.5rem;
+color:#FF6F91;
+}
+
+/* CATEGORY */
+
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.category{
+padding:35px;
+border-radius:25px;
+text-align:center;
+transition:.3s;
+}
+
+.category:nth-child(1){background:var(--pink);}
+.category:nth-child(2){background:var(--blue);}
+.category:nth-child(3){background:var(--mint);}
+.category:nth-child(4){background:var(--purple);}
+.category:nth-child(5){background:var(--cream);}
+
+.category:hover{
+transform:translateY(-10px);
+}
+
+.category span{
+font-size:55px;
+display:block;
+margin-bottom:15px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.product{
+background:white;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.product:hover{
+transform:translateY(-10px);
+}
+
+.product img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.product-content{
+padding:20px;
+}
+
+.price{
+color:#FF6F91;
+font-weight:700;
+margin:10px 0;
+}
+
+.rating{
+color:#FFC107;
+}
+
+/* PROMO */
+
+.promo{
+background:linear-gradient(135deg,#DFF4FF,#FFDDE8);
+padding:60px;
+border-radius:30px;
+text-align:center;
+}
+
+.promo h2{
+font-size:2.5rem;
+color:#FF6F91;
+margin-bottom:20px;
+}
+
+/* TESTI */
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.testi{
+background:#fff;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+/* ABOUT */
+
+.about{
+background:#FFF8ED;
+padding:50px;
+border-radius:30px;
+text-align:center;
+line-height:1.8;
+}
+
+/* FOOTER */
+
+footer{
+background:#FFEAF0;
+padding:60px 8%;
+margin-top:50px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+footer h3{
+color:#FF6F91;
+margin-bottom:15px;
+}
+
+.copyright{
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:2.8rem;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🍼 BabyNest</div>
+
+<nav>
+<ul>
+<li><a href="#">Beranda</a></li>
+<li><a href="#">Produk</a></li>
+<li><a href="#">Promo</a></li>
+<li><a href="#">Tentang</a></li>
+<li><a href="#">Kontak</a></li>
+</ul>
+</nav>
+
+<a href="#" class="btn">Belanja</a>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Semua Kebutuhan Si Kecil dalam Satu Tempat 👶🧸</h1>
+
+<p>
+Temukan berbagai perlengkapan bayi berkualitas,
+mulai dari pakaian bayi, popok, botol susu,
+mainan edukatif hingga perlengkapan ibu dan bayi.
+</p>
+
+<a href="#" class="btn">Belanja Sekarang</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Kategori Produk Bayi</h2>
+</div>
+
+<div class="categories">
+
+<div class="category">
+<span>🍼</span>
+<h3>Botol Susu</h3>
+</div>
+
+<div class="category">
+<span>👕</span>
+<h3>Pakaian Bayi</h3>
+</div>
+
+<div class="category">
+<span>🧸</span>
+<h3>Mainan Edukatif</h3>
+</div>
+
+<div class="category">
+<span>🚼</span>
+<h3>Perlengkapan Mandi</h3>
+</div>
+
+<div class="category">
+<span>🛏️</span>
+<h3>Tempat Tidur Bayi</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Produk Terlaris</h2>
+</div>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80">
+<div class="product-content">
+<h3>Botol Susu Premium</h3>
+<div class="price">Rp 95.000</div>
+<div class="rating">★★★★★</div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80">
+<div class="product-content">
+<h3>Set Pakaian Bayi</h3>
+<div class="price">Rp 120.000</div>
+<div class="rating">★★★★★</div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=800&q=80">
+<div class="product-content">
+<h3>Mainan Edukatif</h3>
+<div class="price">Rp 85.000</div>
+<div class="rating">★★★★☆</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="promo">
+
+<h2>🎉 Promo Bayi Ceria</h2>
+
+<p>
+Diskon hingga 40% untuk perlengkapan bayi pilihan minggu ini.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Testimoni Bunda</h2>
+</div>
+
+<div class="testimonials">
+
+<div class="testi">
+"Produknya lengkap dan kualitasnya bagus."
+</div>
+
+<div class="testi">
+"Pengiriman cepat dan pelayanan ramah."
+</div>
+
+<div class="testi">
+"Anak saya suka mainannya, sangat rekomendasi."
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="about">
+
+<h2>Tentang Kami</h2>
+
+<p>
+BabyNest merupakan toko perlengkapan bayi yang menyediakan
+berbagai kebutuhan ibu dan anak dengan kualitas terbaik.
+</p>
+
+<br>
+
+<p><strong>Owner:</strong> Siti Rohimah</p>
+<p><strong>WhatsApp:</strong> 082297933031</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>BabyNest</h3>
+<p>Perlengkapan bayi lengkap dan terpercaya.</p>
+</div>
+
+<div>
+<h3>Kontak</h3>
+<p>082297933031</p>
+<p>info@babynest.com</p>
+</div>
+
+<div>
+<h3>Jam Operasional</h3>
+<p>Senin - Minggu</p>
+<p>08.00 - 21.00 WIB</p>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 BabyNest | Siti Rohimah
+</div>
+
+</footer>
+
+</body>
+</html>
